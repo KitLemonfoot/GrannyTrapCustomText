@@ -21,6 +21,11 @@
         },
 
         {
+            "games": ["Super Mario 64"],
+            "response": "Now you're probably wondering what I'm going to need all this speed for. After all, I do build up speed for 12 hours. But to answer that… we need to talk about parallel universes; and if you though my other tangents were complicated, just you wait. Okay. So Mario's position is a floating point number, but it's converted to a short when the game uses it to test for collision with floor triangles. In other words, Mario's position can basically be any decimal number but it's converted to an integer between negative 32,768 and positive 32,767 inclusive. So, any fractional portion is truncated and numbers too big or too small are moved into this range using the modulo operator."
+        },
+
+        {
             "games": ["EarthBound"],
             "response": "Hey! L-L-Listen to what I've got to say! When I took Picky to the place where the meteorite landed... Oh! Good evening ma'am. You're looking lovely as usual. *snicker* Anyway, as I was saying, the police that were guarding the meteorite landing left suddenly to deal with the Sharks. You know the Sharks, they're the local ruffians, and they were really going wild. Suddenly, I noticed that Picky was gone. I blame the cops... it certainly wasn't my fault at all. When my dad gets back, I know I'm gonna get it... You're my bestest friend. Won't YOU help me find Picky?"
         },
