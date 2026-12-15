@@ -22,7 +22,7 @@
 
         {
             "games": ["Super Mario 64"],
-            "response": "Now you’re probably wondering what I’m going to need all this speed for. After all, I do build up speed for 12 hours. But to answer that… we need to talk about parallel universes; and if you though my other tangents were complicated, just you wait. Okay. So Mario’s position is a floating point number, but it’s converted to a short when the game uses it to test for collision with floor triangles. In other words, Mario’s position can basically be any decimal number but it’s converted to an integer between negative 32,768 and positive 32,767 inclusive. So, any fractional portion is truncated and numbers too big or too small are moved into this range using the modulo operator."
+            "response": "Now you're probably wondering what I'm going to need all this speed for. After all, I do build up speed for 12 hours. But to answer that… we need to talk about parallel universes; and if you though my other tangents were complicated, just you wait. Okay. So Mario's position is a floating point number, but it's converted to a short when the game uses it to test for collision with floor triangles. In other words, Mario's position can basically be any decimal number but it's converted to an integer between negative 32,768 and positive 32,767 inclusive. So, any fractional portion is truncated and numbers too big or too small are moved into this range using the modulo operator."
         },
 
         {
